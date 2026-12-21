@@ -1,0 +1,6 @@
+{
+  "name": "For Kajuu",
+  "description": "A warm sunset peach and sunflower surprise website made just because for Kajal (Kajuu), with an envelope reveal, scratch-off notes, a playful quiz, reasons she is amazing, and a heartfelt letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
